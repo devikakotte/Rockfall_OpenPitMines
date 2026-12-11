@@ -1,0 +1,9 @@
+datasets/raw/
+datasets/processed/
+*.pt
+.env
+node_modules/
+__pycache__/
+runs/
+backend/storage/
+.venv/

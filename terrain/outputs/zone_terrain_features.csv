@@ -1,0 +1,11 @@
+zone_id,zone_name,selection_basis,centroid_lon,centroid_lat,valid,n_pixels,n_valid_slope_pixels,elevation_mean_m,elevation_min_m,elevation_max_m,relief_m,slope_mean_deg,slope_p90_deg,slope_max_deg,aspect_circular_mean_deg
+Z01,Illustrative Zone 01,depression_candidate,79.50431,18.60542,True,900,900,254.274,196.3,410.025,213.725,14.097,31.007,44.909,314.151
+Z02,Illustrative Zone 02,depression_candidate,79.51681,18.60958,True,900,900,248.78,185.549,513.47,327.921,14.482,36.388,57.887,15.194
+Z03,Illustrative Zone 03,depression_candidate,79.44042,18.63181,True,900,900,277.623,200.232,404.244,204.012,13.439,36.128,52.573,14.306
+Z04,Illustrative Zone 04,depression_candidate,79.57514,18.64292,True,900,900,42.755,-15.455,166.7,182.155,15.749,29.425,44.055,25.119
+Z05,Illustrative Zone 05,depression_candidate,79.53764,18.70542,True,900,900,84.245,10.419,151.629,141.21,10.929,20.829,30.009,4.984
+Z06,Illustrative Zone 06,depression_candidate,79.52931,18.71792,True,900,900,74.596,5.345,184.531,179.187,16.404,27.92,35.468,98.348
+Z07,Illustrative Zone 07,depression_candidate,79.35986,18.75403,True,900,900,243.153,181.227,434.022,252.795,15.085,32.973,41.747,339.377
+Z08,Illustrative Zone 08,depression_candidate,79.49042,18.79292,True,900,900,84.32,26.5,141.297,114.797,14.261,30.887,47.89,50.708
+Z09,Illustrative Zone 09,depression_candidate,79.47236,18.81236,True,900,900,64.493,13.412,156.621,143.209,14.118,34.357,46.115,73.133
+Z10,Illustrative Zone 10,depression_candidate,79.49736,18.84431,True,900,900,99.114,46.319,164.072,117.753,13.315,26.006,38.837,173.691

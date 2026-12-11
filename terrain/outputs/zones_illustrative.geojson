@@ -1,0 +1,498 @@
+{
+ "type": "FeatureCollection",
+ "name": "illustrative_zones",
+ "note": "ILLUSTRATIVE demonstration zones (~0.9 km squares) selected from DEM-derived depression candidates (possible open-cast excavations, unverified) within an approximate Ramagundam window. NOT surveyed mine boundaries. Replace with real GeoJSON polygons (same properties) when available.",
+ "crs_note": "EPSG:4326",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       79.50847222222222,
+       18.601249999999997
+      ],
+      [
+       79.50847222222222,
+       18.60958333333333
+      ],
+      [
+       79.50013888888888,
+       18.60958333333333
+      ],
+      [
+       79.50013888888888,
+       18.601249999999997
+      ],
+      [
+       79.50847222222222,
+       18.601249999999997
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "zone_id": "Z01",
+    "zone_name": "Illustrative Zone 01",
+    "selection_basis": "depression_candidate",
+    "centroid_lon": 79.50431,
+    "centroid_lat": 18.60542,
+    "valid": true,
+    "n_pixels": 900,
+    "n_valid_slope_pixels": 900,
+    "elevation_mean_m": 254.274,
+    "elevation_min_m": 196.3,
+    "elevation_max_m": 410.025,
+    "relief_m": 213.725,
+    "slope_mean_deg": 14.097,
+    "slope_p90_deg": 31.007,
+    "slope_max_deg": 44.909,
+    "aspect_circular_mean_deg": 314.151,
+    "illustrative": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       79.52097222222223,
+       18.605416666666663
+      ],
+      [
+       79.52097222222223,
+       18.613749999999996
+      ],
+      [
+       79.51263888888889,
+       18.613749999999996
+      ],
+      [
+       79.51263888888889,
+       18.605416666666663
+      ],
+      [
+       79.52097222222223,
+       18.605416666666663
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "zone_id": "Z02",
+    "zone_name": "Illustrative Zone 02",
+    "selection_basis": "depression_candidate",
+    "centroid_lon": 79.51681,
+    "centroid_lat": 18.60958,
+    "valid": true,
+    "n_pixels": 900,
+    "n_valid_slope_pixels": 900,
+    "elevation_mean_m": 248.78,
+    "elevation_min_m": 185.549,
+    "elevation_max_m": 513.47,
+    "relief_m": 327.921,
+    "slope_mean_deg": 14.482,
+    "slope_p90_deg": 36.388,
+    "slope_max_deg": 57.887,
+    "aspect_circular_mean_deg": 15.194,
+    "illustrative": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       79.44458333333334,
+       18.627638888888885
+      ],
+      [
+       79.44458333333334,
+       18.635972222222218
+      ],
+      [
+       79.43625,
+       18.635972222222218
+      ],
+      [
+       79.43625,
+       18.627638888888885
+      ],
+      [
+       79.44458333333334,
+       18.627638888888885
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "zone_id": "Z03",
+    "zone_name": "Illustrative Zone 03",
+    "selection_basis": "depression_candidate",
+    "centroid_lon": 79.44042,
+    "centroid_lat": 18.63181,
+    "valid": true,
+    "n_pixels": 900,
+    "n_valid_slope_pixels": 900,
+    "elevation_mean_m": 277.623,
+    "elevation_min_m": 200.232,
+    "elevation_max_m": 404.244,
+    "relief_m": 204.012,
+    "slope_mean_deg": 13.439,
+    "slope_p90_deg": 36.128,
+    "slope_max_deg": 52.573,
+    "aspect_circular_mean_deg": 14.306,
+    "illustrative": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       79.57930555555556,
+       18.638749999999998
+      ],
+      [
+       79.57930555555556,
+       18.64708333333333
+      ],
+      [
+       79.57097222222222,
+       18.64708333333333
+      ],
+      [
+       79.57097222222222,
+       18.638749999999998
+      ],
+      [
+       79.57930555555556,
+       18.638749999999998
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "zone_id": "Z04",
+    "zone_name": "Illustrative Zone 04",
+    "selection_basis": "depression_candidate",
+    "centroid_lon": 79.57514,
+    "centroid_lat": 18.64292,
+    "valid": true,
+    "n_pixels": 900,
+    "n_valid_slope_pixels": 900,
+    "elevation_mean_m": 42.755,
+    "elevation_min_m": -15.455,
+    "elevation_max_m": 166.7,
+    "relief_m": 182.155,
+    "slope_mean_deg": 15.749,
+    "slope_p90_deg": 29.425,
+    "slope_max_deg": 44.055,
+    "aspect_circular_mean_deg": 25.119,
+    "illustrative": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       79.54180555555556,
+       18.701249999999998
+      ],
+      [
+       79.54180555555556,
+       18.70958333333333
+      ],
+      [
+       79.53347222222223,
+       18.70958333333333
+      ],
+      [
+       79.53347222222223,
+       18.701249999999998
+      ],
+      [
+       79.54180555555556,
+       18.701249999999998
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "zone_id": "Z05",
+    "zone_name": "Illustrative Zone 05",
+    "selection_basis": "depression_candidate",
+    "centroid_lon": 79.53764,
+    "centroid_lat": 18.70542,
+    "valid": true,
+    "n_pixels": 900,
+    "n_valid_slope_pixels": 900,
+    "elevation_mean_m": 84.245,
+    "elevation_min_m": 10.419,
+    "elevation_max_m": 151.629,
+    "relief_m": 141.21,
+    "slope_mean_deg": 10.929,
+    "slope_p90_deg": 20.829,
+    "slope_max_deg": 30.009,
+    "aspect_circular_mean_deg": 4.984,
+    "illustrative": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       79.53347222222223,
+       18.713749999999997
+      ],
+      [
+       79.53347222222223,
+       18.72208333333333
+      ],
+      [
+       79.52513888888889,
+       18.72208333333333
+      ],
+      [
+       79.52513888888889,
+       18.713749999999997
+      ],
+      [
+       79.53347222222223,
+       18.713749999999997
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "zone_id": "Z06",
+    "zone_name": "Illustrative Zone 06",
+    "selection_basis": "depression_candidate",
+    "centroid_lon": 79.52931,
+    "centroid_lat": 18.71792,
+    "valid": true,
+    "n_pixels": 900,
+    "n_valid_slope_pixels": 900,
+    "elevation_mean_m": 74.596,
+    "elevation_min_m": 5.345,
+    "elevation_max_m": 184.531,
+    "relief_m": 179.187,
+    "slope_mean_deg": 16.404,
+    "slope_p90_deg": 27.92,
+    "slope_max_deg": 35.468,
+    "aspect_circular_mean_deg": 98.348,
+    "illustrative": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       79.36402777777778,
+       18.74986111111111
+      ],
+      [
+       79.36402777777778,
+       18.75819444444444
+      ],
+      [
+       79.35569444444445,
+       18.75819444444444
+      ],
+      [
+       79.35569444444445,
+       18.74986111111111
+      ],
+      [
+       79.36402777777778,
+       18.74986111111111
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "zone_id": "Z07",
+    "zone_name": "Illustrative Zone 07",
+    "selection_basis": "depression_candidate",
+    "centroid_lon": 79.35986,
+    "centroid_lat": 18.75403,
+    "valid": true,
+    "n_pixels": 900,
+    "n_valid_slope_pixels": 900,
+    "elevation_mean_m": 243.153,
+    "elevation_min_m": 181.227,
+    "elevation_max_m": 434.022,
+    "relief_m": 252.795,
+    "slope_mean_deg": 15.085,
+    "slope_p90_deg": 32.973,
+    "slope_max_deg": 41.747,
+    "aspect_circular_mean_deg": 339.377,
+    "illustrative": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       79.49458333333334,
+       18.788749999999997
+      ],
+      [
+       79.49458333333334,
+       18.79708333333333
+      ],
+      [
+       79.48625,
+       18.79708333333333
+      ],
+      [
+       79.48625,
+       18.788749999999997
+      ],
+      [
+       79.49458333333334,
+       18.788749999999997
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "zone_id": "Z08",
+    "zone_name": "Illustrative Zone 08",
+    "selection_basis": "depression_candidate",
+    "centroid_lon": 79.49042,
+    "centroid_lat": 18.79292,
+    "valid": true,
+    "n_pixels": 900,
+    "n_valid_slope_pixels": 900,
+    "elevation_mean_m": 84.32,
+    "elevation_min_m": 26.5,
+    "elevation_max_m": 141.297,
+    "relief_m": 114.797,
+    "slope_mean_deg": 14.261,
+    "slope_p90_deg": 30.887,
+    "slope_max_deg": 47.89,
+    "aspect_circular_mean_deg": 50.708,
+    "illustrative": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       79.47652777777778,
+       18.808194444444442
+      ],
+      [
+       79.47652777777778,
+       18.816527777777775
+      ],
+      [
+       79.46819444444445,
+       18.816527777777775
+      ],
+      [
+       79.46819444444445,
+       18.808194444444442
+      ],
+      [
+       79.47652777777778,
+       18.808194444444442
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "zone_id": "Z09",
+    "zone_name": "Illustrative Zone 09",
+    "selection_basis": "depression_candidate",
+    "centroid_lon": 79.47236,
+    "centroid_lat": 18.81236,
+    "valid": true,
+    "n_pixels": 900,
+    "n_valid_slope_pixels": 900,
+    "elevation_mean_m": 64.493,
+    "elevation_min_m": 13.412,
+    "elevation_max_m": 156.621,
+    "relief_m": 143.209,
+    "slope_mean_deg": 14.118,
+    "slope_p90_deg": 34.357,
+    "slope_max_deg": 46.115,
+    "aspect_circular_mean_deg": 73.133,
+    "illustrative": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       79.50152777777778,
+       18.840138888888887
+      ],
+      [
+       79.50152777777778,
+       18.84847222222222
+      ],
+      [
+       79.49319444444444,
+       18.84847222222222
+      ],
+      [
+       79.49319444444444,
+       18.840138888888887
+      ],
+      [
+       79.50152777777778,
+       18.840138888888887
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "zone_id": "Z10",
+    "zone_name": "Illustrative Zone 10",
+    "selection_basis": "depression_candidate",
+    "centroid_lon": 79.49736,
+    "centroid_lat": 18.84431,
+    "valid": true,
+    "n_pixels": 900,
+    "n_valid_slope_pixels": 900,
+    "elevation_mean_m": 99.114,
+    "elevation_min_m": 46.319,
+    "elevation_max_m": 164.072,
+    "relief_m": 117.753,
+    "slope_mean_deg": 13.315,
+    "slope_p90_deg": 26.006,
+    "slope_max_deg": 38.837,
+    "aspect_circular_mean_deg": 173.691,
+    "illustrative": true
+   }
+  }
+ ]
+}

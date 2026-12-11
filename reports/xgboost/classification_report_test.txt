@@ -1,0 +1,11 @@
+EXPERIMENTAL - synthetic rule-derived labels (agreement with rule, not real accuracy)
+
+              precision    recall  f1-score   support
+
+         Low      0.885     0.904     0.894       375
+    Moderate      0.843     0.794     0.818       379
+        High      0.769     0.842     0.804       146
+
+    accuracy                          0.848       900
+   macro avg      0.832     0.847     0.839       900
+weighted avg      0.849     0.848     0.848       900

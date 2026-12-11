@@ -1,0 +1,21 @@
+# YOLOv8 training configuration (used by train_yolo.py and the Colab notebook)
+model: yolov8s.pt        # pretrained COCO checkpoint; small dataset (~290 train imgs) -> small model, fine-tuned
+data: data.yaml          # replaced at runtime with absolute path
+epochs: 100
+patience: 25
+imgsz: 640
+batch: 16
+seed: 42
+optimizer: auto
+cos_lr: true
+close_mosaic: 10
+fliplr: 0.5
+flipud: 0.0              # no vertical flip: slope geometry/gravity direction matters
+mosaic: 1.0
+scale: 0.5
+degrees: 5.0
+hsv_h: 0.015
+hsv_s: 0.5
+hsv_v: 0.3
+project: runs
+name: rockfall_yolov8s

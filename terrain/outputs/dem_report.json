@@ -1,0 +1,87 @@
+{
+  "source_file": "Copernicus_DSM_COG_10_N18_00_E079_00_DEM.tif",
+  "validation": {
+    "driver": "GTiff",
+    "crs": "EPSG:4326",
+    "width": 3600,
+    "height": 3600,
+    "bands": 1,
+    "dtype": "float32",
+    "bounds": {
+      "west": 78.99986111111112,
+      "south": 18.000138888888888,
+      "east": 79.99986111111112,
+      "north": 19.000138888888888
+    },
+    "resolution_deg": [
+      0.0002777777777777778,
+      0.0002777777777777778
+    ],
+    "nodata": null,
+    "pixel_size_m_at_centre": {
+      "ns": 30.746153712524546,
+      "ew": 29.333995110799506
+    },
+    "declared_nodata": null,
+    "n_invalid": 0,
+    "n_negative_kept": 106,
+    "elevation_m": {
+      "min": -15.455096244812012,
+      "max": 651.9261474609375,
+      "mean": 222.81003456790123
+    },
+    "covers_point": true
+  },
+  "analysis_window_wsen": [
+    79.3,
+    18.6,
+    79.7,
+    18.9
+  ],
+  "window_note": "Approximate analysis window around Ramagundam chosen for processing; NOT a mine boundary.",
+  "window": {
+    "shape": [
+      1080,
+      1440
+    ],
+    "nodata_handling": {
+      "declared_nodata": null,
+      "n_invalid": 0,
+      "n_negative_kept": 106
+    },
+    "pixel_m": {
+      "ns": 30.74697019734587,
+      "ew": 29.291115346113845
+    },
+    "elevation": {
+      "min": -15.455096244812012,
+      "max": 528.0797119140625,
+      "mean": 170.5152366255144
+    },
+    "slope_deg": {
+      "mean": 2.3922717571258545,
+      "p50": 1.1906903982162476,
+      "p95": 9.151522636413574,
+      "max": 57.88730239868164
+    },
+    "method": "Horn 3x3 slope/aspect; per-row geodesic pixel size (WGS84) because CRS is EPSG:4326 (degrees)"
+  },
+  "negative_elevation_cluster": {
+    "n_pixels": 106,
+    "centre_lon": 79.57549266247379,
+    "centre_lat": 18.64514937106918,
+    "min_m": -15.455096244812012,
+    "note": "Compact cluster of values below 0 m. Kept as valid (not NoData). Could be a deep excavation or a DSM artefact - UNVERIFIED; check against imagery."
+  },
+  "depression_candidates": {
+    "rule": "elev < 61x61-px mean - 30.0 m, connected area >= 25 px",
+    "n_components": 36,
+    "n_pixels": 15380,
+    "note": "DEM-derived candidates only; not verified against imagery, not mine boundaries."
+  },
+  "zones_from_depressions": 10,
+  "zones": {
+    "n": 10,
+    "definition": "XGBoost feature 'elevation' = zone mean elevation (m); 'slope angle' = zone mean Horn slope (deg). p90/max also stored."
+  }
+}

@@ -1,0 +1,39 @@
+# =====================================================================================================
+# EXPERIMENTAL, SYNTHETIC LABELLING RULE.  These are NOT geotechnical standards and NOT validated.
+# They are a transparent placeholder so the XGBoost pipeline can be built and tested end to end.
+# A model trained on labels produced by this rule can only learn this rule.
+# =====================================================================================================
+version: 1
+features:   # model input order (must be identical in training and inference)
+  - crack_count
+  - loose_rock_count
+  - rockfall_count
+  - avg_confidence
+  - elevation_m
+  - slope_deg
+  - rainfall_24h_mm
+  - temperature_c
+  - relative_humidity_pct
+  - wind_speed_kmh
+classes: {0: Low, 1: Moderate, 2: High}
+rule:
+  # detection evidence sub-score (0-1): weighted, capped counts, scaled by detector confidence
+  detection:
+    weights: {crack_count: 2.0, loose_rock_count: 0.7, rockfall_count: 1.2}
+    caps:    {crack_count: 3,   loose_rock_count: 5,   rockfall_count: 6}
+    confidence_scaling: {base: 0.5, slope: 0.5}   # factor = base + slope * avg_confidence
+  slope:    {start_deg: 3.0,  full_deg: 20.0}     # DEM-derived mean zone slope (30 m DSM: smoothed, under-estimates bench slopes)
+  rain:     {start_mm: 0.0,   full_mm: 50.0}      # 24 h accumulated precipitation
+  humidity: {start_pct: 60.0, full_pct: 100.0}
+  wind:     {start_kmh: 0.0,  full_kmh: 60.0}
+  weights: {detection: 0.40, slope: 0.30, rain: 0.20, humidity: 0.06, wind: 0.04}
+  rain_slope_interaction: 0.10                    # extra score = 0.10 * s_rain * s_slope
+  # elevation and temperature deliberately have ZERO weight: no basis for a rule. The model should learn ~0 importance for them.
+  thresholds: {moderate: 0.18, high: 0.36}        # score < moderate -> Low ; < high -> Moderate ; else High
+label_noise:
+  fraction: 0.08          # share of labels moved by one class (simulates annotator disagreement; seeded). Keeps scores from being a trivial 100 %
+  seed: 7
+generator:
+  n_rows: 6000
+  seed: 42
+  split_fractions: {train: 0.70, val: 0.15, test: 0.15}   # assigned per TERRAIN BLOCK so no terrain block appears in two splits

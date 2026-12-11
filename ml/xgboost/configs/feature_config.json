@@ -1,0 +1,187 @@
+{
+  "model_file": "risk_xgb_EXPERIMENTAL.json",
+  "status": "EXPERIMENTAL",
+  "labels_are_synthetic": true,
+  "validated_on_real_data": false,
+  "features": [
+    "crack_count",
+    "loose_rock_count",
+    "rockfall_count",
+    "avg_confidence",
+    "elevation_m",
+    "slope_deg",
+    "rainfall_24h_mm",
+    "temperature_c",
+    "relative_humidity_pct",
+    "wind_speed_kmh"
+  ],
+  "classes": {
+    "0": "Low",
+    "1": "Moderate",
+    "2": "High"
+  },
+  "hard_valid_ranges": {
+    "crack_count": [
+      0,
+      1000
+    ],
+    "loose_rock_count": [
+      0,
+      1000
+    ],
+    "rockfall_count": [
+      0,
+      1000
+    ],
+    "avg_confidence": [
+      0,
+      1
+    ],
+    "elevation_m": [
+      -100,
+      9000
+    ],
+    "slope_deg": [
+      0,
+      90
+    ],
+    "rainfall_24h_mm": [
+      0,
+      1000
+    ],
+    "temperature_c": [
+      -90,
+      60
+    ],
+    "relative_humidity_pct": [
+      0,
+      100
+    ],
+    "wind_speed_kmh": [
+      0,
+      400
+    ]
+  },
+  "training_ranges": {
+    "crack_count": {
+      "min": 0.0,
+      "max": 5.0,
+      "mean": 0.21476190476190476,
+      "p01": 0.0,
+      "p99": 2.0
+    },
+    "loose_rock_count": {
+      "min": 0.0,
+      "max": 12.0,
+      "mean": 1.5016666666666667,
+      "p01": 0.0,
+      "p99": 7.0
+    },
+    "rockfall_count": {
+      "min": 0.0,
+      "max": 13.0,
+      "mean": 2.0169047619047618,
+      "p01": 0.0,
+      "p99": 8.0
+    },
+    "avg_confidence": {
+      "min": 0.0,
+      "max": 0.8012,
+      "mean": 0.47902999999999996,
+      "p01": 0.0,
+      "p99": 0.731303
+    },
+    "elevation_m": {
+      "min": 51.26,
+      "max": 337.17,
+      "mean": 191.13688571428568,
+      "p01": 82.89,
+      "p99": 314.55
+    },
+    "slope_deg": {
+      "min": 0.478,
+      "max": 23.251,
+      "mean": 6.716117619047619,
+      "p01": 0.718,
+      "p99": 21.46
+    },
+    "rainfall_24h_mm": {
+      "min": 0.0,
+      "max": 175.19,
+      "mean": 4.920235714285714,
+      "p01": 0.0,
+      "p99": 48.36270000000006
+    },
+    "temperature_c": {
+      "min": 12.0,
+      "max": 46.0,
+      "mean": 30.01221428571429,
+      "p01": 13.8,
+      "p99": 45.801000000000016
+    },
+    "relative_humidity_pct": {
+      "min": 10.0,
+      "max": 100.0,
+      "mean": 59.773500000000006,
+      "p01": 14.497,
+      "p99": 100.0
+    },
+    "wind_speed_kmh": {
+      "min": 0.1,
+      "max": 36.6,
+      "mean": 7.072761904761904,
+      "p01": 0.5,
+      "p99": 21.902000000000044
+    }
+  },
+  "integer_features": [
+    "crack_count",
+    "loose_rock_count",
+    "rockfall_count"
+  ],
+  "missing_value_policy": "REJECT: all 10 features are required; no imputation. Callers must report 'insufficient inputs' instead of predicting.",
+  "consistency_rules": [
+    "avg_confidence must be 0 when the three counts are all 0, and > 0 otherwise"
+  ],
+  "feature_definitions": {
+    "crack_count": "number of YOLO 'crack' detections (conf >= 0.25) in the analysed image of the zone",
+    "loose_rock_count": "number of YOLO 'loose_rock' detections (conf >= 0.25) in the same image",
+    "rockfall_count": "number of YOLO 'rockfall' detections (conf >= 0.25) in the same image",
+    "avg_confidence": "mean confidence over ALL detections of those three classes in that image; 0.0 if none",
+    "elevation_m": "mean DEM elevation (Copernicus GLO-30 DSM) inside the zone polygon",
+    "slope_deg": "mean Horn slope (deg, geodesic pixel size) inside the zone polygon from the 30 m DSM",
+    "rainfall_24h_mm": "sum of hourly Open-Meteo precipitation over the 24 h ending at the observation hour (>=80 % coverage)",
+    "temperature_c": "Open-Meteo 2 m temperature at the observation hour",
+    "relative_humidity_pct": "Open-Meteo 2 m relative humidity at the observation hour",
+    "wind_speed_kmh": "Open-Meteo 10 m wind speed at the observation hour"
+  },
+  "disclaimer": "Experimental prototype trained on SYNTHETIC rule-derived labels. Not validated, not a certified mine-safety warning. Professional geotechnical review is required before any operational use.",
+  "training": {
+    "rules_version": 1,
+    "dataset": "synthetic_risk_dataset_EXPERIMENTAL.csv",
+    "dataset_sha256": "dcfe858e551ead19c5f306d9891ddc22517ffae4111f39e8832ff4f0233222f4",
+    "n_train": 4200,
+    "n_val": 900,
+    "n_test": 900,
+    "best_iteration": 177,
+    "params": {
+      "objective": "multi:softprob",
+      "n_estimators": 600,
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "min_child_weight": 3,
+      "reg_lambda": 1.0,
+      "tree_method": "hist",
+      "early_stopping_rounds": 40,
+      "eval_metric": "mlogloss",
+      "random_state": 42,
+      "n_jobs": 1
+    },
+    "xgboost": "3.4.1",
+    "sklearn": "1.8.0",
+    "python": "3.12.3"
+  },
+  "detection_confidence_threshold": 0.25
+}

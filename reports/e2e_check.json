@@ -1,0 +1,86 @@
+{
+  "run_at_utc": "2026-11-01T08:33:05.379863+00:00",
+  "base": "http://127.0.0.1:8000",
+  "zone": "Z05",
+  "image": "C:\\path\\to\\your\\rock_photo.jpg",
+  "steps": [
+    {
+      "step": "1  backend health + components",
+      "status": "PASS",
+      "detail": "v0.3.0, DB + YOLO + risk model + terrain present",
+      "seconds": 0.02
+    },
+    {
+      "step": "2  zones (10, illustrative, polygons)",
+      "status": "PASS",
+      "detail": "zone Z05 elevation 84.2 m, slope 10.9 deg",
+      "seconds": 0.03
+    },
+    {
+      "step": "3  terrain (DEM info + slope at zone)",
+      "status": "PASS",
+      "detail": "CRS EPSG:4326, point slope 3.238 deg, elevation 70.696 m",
+      "seconds": 0.02
+    },
+    {
+      "step": "4  live weather (Open-Meteo) for the zone",
+      "status": "PASS",
+      "detail": "32.0 C, 56.0% RH, 6.9 km/h, 0.0 mm at 2026-11-01T08:30:00Z",
+      "seconds": 0.74
+    },
+    {
+      "step": "5  image upload",
+      "status": "FAIL",
+      "detail": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\path\\\\to\\\\your\\\\rock_photo.jpg'",
+      "seconds": 0.0
+    },
+    {
+      "step": "6  YOLO detection (real model, default threshold)",
+      "status": "FAIL",
+      "detail": "KeyError: 'image'",
+      "seconds": 0.0
+    },
+    {
+      "step": "7  risk assessment (pipeline: detection + DEM + live weather)",
+      "status": "FAIL",
+      "detail": "KeyError: 'det'",
+      "seconds": 0.0
+    },
+    {
+      "step": "8  what-if risk -> High -> alert (manual input)",
+      "status": "PASS",
+      "detail": "High, alert ALT-20261101-0005 (deduplicated=False)",
+      "seconds": 2.0
+    },
+    {
+      "step": "9  alert detail + evidence + lifecycle",
+      "status": "PASS",
+      "detail": "1 test alert(s) acknowledged and resolved",
+      "seconds": 0.02
+    },
+    {
+      "step": "10 dashboard reflects the data",
+      "status": "FAIL",
+      "detail": "KeyError: 'det'",
+      "seconds": 0.01
+    },
+    {
+      "step": "11 reports (generate + CSV/JSON/MD download)",
+      "status": "PASS",
+      "detail": "4 reports, 12 downloads OK",
+      "seconds": 0.09
+    },
+    {
+      "step": "12 database consistency (/api/system/consistency)",
+      "status": "PASS",
+      "detail": "14 passed, 1 warnings (pipeline_weather_matches_zone_and_hour), 0 failed",
+      "seconds": 0.04
+    },
+    {
+      "step": "13 frontend reachable + CORS from the Vite origin",
+      "status": "SKIP",
+      "detail": "frontend not running at http://127.0.0.1:5173 (start it with npm run dev)",
+      "seconds": 2.24
+    }
+  ]
+}
